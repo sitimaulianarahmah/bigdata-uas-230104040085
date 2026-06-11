@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+output/
+data/
+
+.sparkStaging/
+.metastore_db/
+
+.ipynb_checkpoints/
+
+*.log
